@@ -1,0 +1,5 @@
+# Core app: Python 3.10+ standard library only. Everything below is optional but recommended.
+cryptography>=41      # encryption at rest (without it the app runs unencrypted and says so in the UI)
+scikit-learn>=1.3     # only for the ML layer of PromptShield (MCPCONNECT_SHIELD_ML=1)
+# mcp>=1.0            # only for mcp_bridge.py and attaching real MCP servers over stdio
+# playwright>=1.40    # only for tests/e2e_browser.py   (then: playwright install chromium)
